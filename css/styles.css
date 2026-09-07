@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #ffeff4;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: linear-gradient(135deg, #ff7eb9, #ff65a3);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    box-shadow: 0 4px 12px rgba(255, 101, 163, 0.3);
+}
+
+header h1 {
+    font-family: 'Fredoka One', cursive;
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 0px #d83a79;
+}
+
+.search-container {
+    margin-top: 1.5rem;
+}
+
+.search-container input {
+    width: 90%;
+    max-width: 400px;
+    padding: 0.8rem 1.2rem;
+    border-radius: 25px;
+    border: 2px solid #fff;
+    font-size: 1rem;
+    outline: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    transition: all 0.3s ease;
+}
+
+.search-container input:focus {
+    transform: scale(1.02);
+    border-color: #ffd166;
+}
+
+main {
+    flex: 1;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 3px solid #ffe3ec;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(255, 101, 163, 0.2);
+}
+
+.card img {
+    width: 1005;
+    height: 180px;
+    object-fit: cover;
+    background-color: #ffd1dc;
+}
+
+.card-info {
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-info h3 {
+    font-family: 'Fredoka One', cursive;
+    color: #ff3b8d;
+    margin-bottom: 0.5rem;
+}
+
+card-info .platform {
+    display: inline-block;
+    background-color: #ffd166;
+    color: #523a00;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    margin-bottom: 0.8rem;
+    width: fit-content;
+}
+
+.card-info p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #ffb6c1;
+    color: #4a2e35;
+    font-weight: 600;
+    margin-top: auto;
+}
